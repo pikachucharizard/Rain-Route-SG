@@ -26,5 +26,3 @@ jobs:
         with:
           name: RainRouteSG-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-          name: QuickReply-apk
-          path: app/build/outputs/apk/release/*.apk
